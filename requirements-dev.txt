@@ -1,0 +1,7 @@
+-r requirements.txt
+pytest>=8.4,<10.0
+pytest-asyncio>=1.0,<2.0
+pytest-cov>=6.0,<8.0
+httpx>=0.28,<1.0
+ruff>=0.8,<1.0
+pycodestyle>=2.12,<3.0

@@ -1,0 +1,9 @@
+# PEP8: строки до 79 символов
+line-length = 79
+target-version = "py314"
+extend-exclude = [".venv"]
+
+[lint]
+select = ["E", "W", "F", "I", "N", "B", "UP"]
+# B008 - Depends()/Query() в аргументах - штатный приём FastAPI
+ignore = ["B008", "UP042", "UP046"]

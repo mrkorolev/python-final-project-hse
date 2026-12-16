@@ -1,0 +1,8 @@
+[run]
+source = app
+branch = True
+# SQLAlchemy async работает через greenlet, хеширование паролей - через потоки
+concurrency = greenlet,thread
+
+[report]
+show_missing = True
